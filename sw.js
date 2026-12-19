@@ -1,5 +1,5 @@
 /* Site-Lite service worker — офлайн-доступ, версионируемый кэш */
-var CACHE = 'site-lite-v2';
+var CACHE = 'site-lite-v3';
 var CORE = ['./', './index.html', './css/qkc-core.css', './css/site.css', './js/qkc-core.js', './js/site.js',
             './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png', './assets/icon-512.png',
             './new-year.js', './new-year.css'
